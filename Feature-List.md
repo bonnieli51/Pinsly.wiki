@@ -9,7 +9,7 @@ Pinsly is a platform used for sharing and organizing photo-based ideas and conte
 + Logged in users can edit their exiting board and pins
 + Logged in users can delete pins and boards
 + Logged in users can create boards and pins
-### 4. Board (Home) (3 Days)
+### 4. Board  (3 Days)
 + Can be created deleted or deleted in users' profile page
 + Contains an image and description
 ### 5. Pins (Home)(Board Page) (2 days)
